@@ -1,8 +1,9 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with I’m currently working on Stabilizing sequential incident handling and refining the LangGraph-based routing for autonomous diagnostics. 👯 I’m looking to collaborate on Advanced MLOps integrations (Datadog/Prometheus hooks) and expanding the synthetic runbook library for LLM serving stacks.
-🤝 I’m looking for help with Real-time drift visualization algorithms and optimizing the SSE (Server-Sent Events) stream for high-frequency model metrics.
-🌱 I’m currently learning how to build Multi-agent orchestration patterns using LangGraph and CopilotKit for collaborative human-AI troubleshooting. 💬 Ask me about Human-in-the-Loop (HITL) architectures, optimistic UI state for agentic workflows, and frosted-glass design aesthetics. 
-⚡ Fun fact: While this project handles high-stakes model failures, the synthetic data it generates for "Data Drift" is so realistic it once accidentally triggered a real (simulated) panic in the dev environment.<br>🌱 I’m currently learning<br>💬 Ask me about<br>
+🔭 I’m currently working on **LOCK IN** — *Stop larping. Lock in.* A Gen Z voice task agent for the Sarvam Year-End Hackathon (Track: Stop Procrastinating): speak or type the task you keep delaying → **Saaras** (`saaras:v4`) transcribes → **Sarvam 105B** (`sarvam-105b-conversations`) roasts the larping and returns 3 concrete steps + a first action → **Bulbul** (`bulbul:v4-flash`) speaks the roast/cheer aloud → 25-min lock-in timer, aura/streak, evolving mascot LOCKY (Cooked / Performative / Locked In), collectible cards + binder, and **Zomato-style roast reminders** (browser opt-in, in-app toast with LOCK IN NOW CTA, auto triggers, 3/hour cap, quiet hours).<br>
+👉 [github.com/zain22972/lockin](https://github.com/zain22972/lockin) · FastAPI + React + Vite + TypeScript · Hyderabadi / Hinglish / हिंदी / English · mock fallback (`USE_MOCK_SARVAM=true`)<br>
+👯 I’m looking to collaborate on AI voice agents, LLM-powered consumer apps and hackathon builds.<br>
+🌱 I’m currently learning multi-agent orchestration patterns and voice-first product design.<br>
+💬 Ask me about Sarvam APIs (105B, Saaras, Bulbul), voice UX, and shipping hackathon demos with a mock-first fallback.
 
 
 # 💻 Tech Stack:
